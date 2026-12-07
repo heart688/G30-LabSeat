@@ -1,0 +1,8 @@
+{
+  "camera_id": "lab-cam-1",
+  "profile": "production",
+  "normalized": true,
+  "seats": [
+    { "id": "A1", "seat": [0.08, 0.14, 0.23, 0.58], "desk": [0.23, 0.39, 0.44, 0.58] }
+  ]
+}

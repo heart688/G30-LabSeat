@@ -1,0 +1,1154 @@
+{
+  "seats": [
+    {
+      "spaceName": "805",
+      "spaceId": "20805",
+      "spaceCode": "5A805",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 88.5,
+        "y": 91.8
+      }
+    },
+    {
+      "spaceName": "806",
+      "spaceId": "20806",
+      "spaceCode": "5A806",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 107.5,
+        "y": 91.8
+      }
+    },
+    {
+      "spaceName": "807",
+      "spaceId": "20807",
+      "spaceCode": "5A807",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 126.5,
+        "y": 91.8
+      }
+    },
+    {
+      "spaceName": "808",
+      "spaceId": "20808",
+      "spaceCode": "5A808",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 145.5,
+        "y": 91.8
+      }
+    },
+    {
+      "spaceName": "809",
+      "spaceId": "20809",
+      "spaceCode": "5A809",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 164.5,
+        "y": 91.8
+      }
+    },
+    {
+      "spaceName": "810",
+      "spaceId": "20810",
+      "spaceCode": "5A810",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 183.5,
+        "y": 91.8
+      }
+    },
+    {
+      "spaceName": "811",
+      "spaceId": "20811",
+      "spaceCode": "5A811",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 202.5,
+        "y": 91.8
+      }
+    },
+    {
+      "spaceName": "812",
+      "spaceId": "20812",
+      "spaceCode": "5A812",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 221.5,
+        "y": 91.8
+      }
+    },
+    {
+      "spaceName": "813",
+      "spaceId": "20813",
+      "spaceCode": "5A813",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 88.5,
+        "y": 109.4
+      }
+    },
+    {
+      "spaceName": "814",
+      "spaceId": "20814",
+      "spaceCode": "5A814",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 107.5,
+        "y": 109.4
+      }
+    },
+    {
+      "spaceName": "815",
+      "spaceId": "20815",
+      "spaceCode": "5A815",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 126.5,
+        "y": 109.4
+      }
+    },
+    {
+      "spaceName": "816",
+      "spaceId": "20816",
+      "spaceCode": "5A816",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 145.5,
+        "y": 109.4
+      }
+    },
+    {
+      "spaceName": "817",
+      "spaceId": "20817",
+      "spaceCode": "5A817",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 164.5,
+        "y": 109.4
+      }
+    },
+    {
+      "spaceName": "818",
+      "spaceId": "20818",
+      "spaceCode": "5A818",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 183.5,
+        "y": 109.4
+      }
+    },
+    {
+      "spaceName": "819",
+      "spaceId": "20819",
+      "spaceCode": "5A819",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 202.5,
+        "y": 109.4
+      }
+    },
+    {
+      "spaceName": "820",
+      "spaceId": "20820",
+      "spaceCode": "5A820",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 221.5,
+        "y": 109.4
+      }
+    },
+    {
+      "spaceName": "821",
+      "spaceId": "20821",
+      "spaceCode": "5A821",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 88.5,
+        "y": 127
+      }
+    },
+    {
+      "spaceName": "822",
+      "spaceId": "20822",
+      "spaceCode": "5A822",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 107.5,
+        "y": 127
+      }
+    },
+    {
+      "spaceName": "823",
+      "spaceId": "20823",
+      "spaceCode": "5A823",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 126.5,
+        "y": 127
+      }
+    },
+    {
+      "spaceName": "824",
+      "spaceId": "20824",
+      "spaceCode": "5A824",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 145.5,
+        "y": 127
+      }
+    },
+    {
+      "spaceName": "825",
+      "spaceId": "20825",
+      "spaceCode": "5A825",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 164.5,
+        "y": 127
+      }
+    },
+    {
+      "spaceName": "826",
+      "spaceId": "20826",
+      "spaceCode": "5A826",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 183.5,
+        "y": 127
+      }
+    },
+    {
+      "spaceName": "827",
+      "spaceId": "20827",
+      "spaceCode": "5A827",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 202.5,
+        "y": 127
+      }
+    },
+    {
+      "spaceName": "828",
+      "spaceId": "20828",
+      "spaceCode": "5A828",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 221.5,
+        "y": 127
+      }
+    },
+    {
+      "spaceName": "829",
+      "spaceId": "20829",
+      "spaceCode": "5A829",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 88.5,
+        "y": 144.6
+      }
+    },
+    {
+      "spaceName": "830",
+      "spaceId": "20830",
+      "spaceCode": "5A830",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 107.5,
+        "y": 144.6
+      }
+    },
+    {
+      "spaceName": "831",
+      "spaceId": "20831",
+      "spaceCode": "5A831",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 126.5,
+        "y": 144.6
+      }
+    },
+    {
+      "spaceName": "832",
+      "spaceId": "20832",
+      "spaceCode": "5A832",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 145.5,
+        "y": 144.6
+      }
+    },
+    {
+      "spaceName": "833",
+      "spaceId": "20833",
+      "spaceCode": "5A833",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 164.5,
+        "y": 144.6
+      }
+    },
+    {
+      "spaceName": "834",
+      "spaceId": "20834",
+      "spaceCode": "5A834",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 183.5,
+        "y": 144.6
+      }
+    },
+    {
+      "spaceName": "835",
+      "spaceId": "20835",
+      "spaceCode": "5A835",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 202.5,
+        "y": 144.6
+      }
+    },
+    {
+      "spaceName": "836",
+      "spaceId": "20836",
+      "spaceCode": "5A836",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 221.5,
+        "y": 144.6
+      }
+    },
+    {
+      "spaceName": "837",
+      "spaceId": "20837",
+      "spaceCode": "5A837",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 88.5,
+        "y": 162.2
+      }
+    },
+    {
+      "spaceName": "838",
+      "spaceId": "20838",
+      "spaceCode": "5B838",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 89.86,
+        "y": 224.2
+      }
+    },
+    {
+      "spaceName": "839",
+      "spaceId": "20839",
+      "spaceCode": "5B839",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 111.57,
+        "y": 224.2
+      }
+    },
+    {
+      "spaceName": "840",
+      "spaceId": "20840",
+      "spaceCode": "5B840",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 133.29,
+        "y": 224.2
+      }
+    },
+    {
+      "spaceName": "841",
+      "spaceId": "20841",
+      "spaceCode": "5B841",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 155,
+        "y": 224.2
+      }
+    },
+    {
+      "spaceName": "842",
+      "spaceId": "20842",
+      "spaceCode": "5B842",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 176.71,
+        "y": 224.2
+      }
+    },
+    {
+      "spaceName": "843",
+      "spaceId": "20843",
+      "spaceCode": "5B843",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 198.43,
+        "y": 224.2
+      }
+    },
+    {
+      "spaceName": "844",
+      "spaceId": "20844",
+      "spaceCode": "5B844",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 220.14,
+        "y": 224.2
+      }
+    },
+    {
+      "spaceName": "845",
+      "spaceId": "20845",
+      "spaceCode": "5B845",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 89.86,
+        "y": 244.6
+      }
+    },
+    {
+      "spaceName": "846",
+      "spaceId": "20846",
+      "spaceCode": "5B846",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 111.57,
+        "y": 244.6
+      }
+    },
+    {
+      "spaceName": "847",
+      "spaceId": "20847",
+      "spaceCode": "5B847",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 133.29,
+        "y": 244.6
+      }
+    },
+    {
+      "spaceName": "848",
+      "spaceId": "20848",
+      "spaceCode": "5B848",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 155,
+        "y": 244.6
+      }
+    },
+    {
+      "spaceName": "849",
+      "spaceId": "20849",
+      "spaceCode": "5B849",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 176.71,
+        "y": 244.6
+      }
+    },
+    {
+      "spaceName": "850",
+      "spaceId": "20850",
+      "spaceCode": "5B850",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 198.43,
+        "y": 244.6
+      }
+    },
+    {
+      "spaceName": "851",
+      "spaceId": "20851",
+      "spaceCode": "5B851",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 220.14,
+        "y": 244.6
+      }
+    },
+    {
+      "spaceName": "852",
+      "spaceId": "20852",
+      "spaceCode": "5B852",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 89.86,
+        "y": 265
+      }
+    },
+    {
+      "spaceName": "853",
+      "spaceId": "20853",
+      "spaceCode": "5B853",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 111.57,
+        "y": 265
+      }
+    },
+    {
+      "spaceName": "854",
+      "spaceId": "20854",
+      "spaceCode": "5B854",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 133.29,
+        "y": 265
+      }
+    },
+    {
+      "spaceName": "855",
+      "spaceId": "20855",
+      "spaceCode": "5B855",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 155,
+        "y": 265
+      }
+    },
+    {
+      "spaceName": "856",
+      "spaceId": "20856",
+      "spaceCode": "5B856",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 176.71,
+        "y": 265
+      }
+    },
+    {
+      "spaceName": "857",
+      "spaceId": "20857",
+      "spaceCode": "5B857",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 198.43,
+        "y": 265
+      }
+    },
+    {
+      "spaceName": "858",
+      "spaceId": "20858",
+      "spaceCode": "5B858",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 220.14,
+        "y": 265
+      }
+    },
+    {
+      "spaceName": "859",
+      "spaceId": "20859",
+      "spaceCode": "5B859",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 89.86,
+        "y": 285.4
+      }
+    },
+    {
+      "spaceName": "860",
+      "spaceId": "20860",
+      "spaceCode": "5B860",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 111.57,
+        "y": 285.4
+      }
+    },
+    {
+      "spaceName": "861",
+      "spaceId": "20861",
+      "spaceCode": "5B861",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 133.29,
+        "y": 285.4
+      }
+    },
+    {
+      "spaceName": "862",
+      "spaceId": "20862",
+      "spaceCode": "5B862",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 155,
+        "y": 285.4
+      }
+    },
+    {
+      "spaceName": "863",
+      "spaceId": "20863",
+      "spaceCode": "5B863",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 176.71,
+        "y": 285.4
+      }
+    },
+    {
+      "spaceName": "864",
+      "spaceId": "20864",
+      "spaceCode": "5B864",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 198.43,
+        "y": 285.4
+      }
+    },
+    {
+      "spaceName": "865",
+      "spaceId": "20865",
+      "spaceCode": "5B865",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 220.14,
+        "y": 285.4
+      }
+    },
+    {
+      "spaceName": "866",
+      "spaceId": "20866",
+      "spaceCode": "5B866",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 89.86,
+        "y": 305.8
+      }
+    },
+    {
+      "spaceName": "867",
+      "spaceId": "20867",
+      "spaceCode": "5B867",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 111.57,
+        "y": 305.8
+      }
+    },
+    {
+      "spaceName": "868",
+      "spaceId": "20868",
+      "spaceCode": "5B868",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 133.29,
+        "y": 305.8
+      }
+    },
+    {
+      "spaceName": "869",
+      "spaceId": "20869",
+      "spaceCode": "5B869",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 155,
+        "y": 305.8
+      }
+    },
+    {
+      "spaceName": "870",
+      "spaceId": "20870",
+      "spaceCode": "5B870",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 176.71,
+        "y": 305.8
+      }
+    },
+    {
+      "spaceName": "871",
+      "spaceId": "20871",
+      "spaceCode": "5C871",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 282,
+        "y": 257.38
+      }
+    },
+    {
+      "spaceName": "872",
+      "spaceId": "20872",
+      "spaceCode": "5C872",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 300,
+        "y": 257.38
+      }
+    },
+    {
+      "spaceName": "873",
+      "spaceId": "20873",
+      "spaceCode": "5C873",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 318,
+        "y": 257.38
+      }
+    },
+    {
+      "spaceName": "874",
+      "spaceId": "20874",
+      "spaceCode": "5C874",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 336,
+        "y": 257.38
+      }
+    },
+    {
+      "spaceName": "875",
+      "spaceId": "20875",
+      "spaceCode": "5C875",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 354,
+        "y": 257.38
+      }
+    },
+    {
+      "spaceName": "876",
+      "spaceId": "20876",
+      "spaceCode": "5C876",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 372,
+        "y": 257.38
+      }
+    },
+    {
+      "spaceName": "877",
+      "spaceId": "20877",
+      "spaceCode": "5C877",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 390,
+        "y": 257.38
+      }
+    },
+    {
+      "spaceName": "878",
+      "spaceId": "20878",
+      "spaceCode": "5C878",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 408,
+        "y": 257.38
+      }
+    },
+    {
+      "spaceName": "879",
+      "spaceId": "20879",
+      "spaceCode": "5C879",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 426,
+        "y": 257.38
+      }
+    },
+    {
+      "spaceName": "880",
+      "spaceId": "20880",
+      "spaceCode": "5C880",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 444,
+        "y": 257.38
+      }
+    },
+    {
+      "spaceName": "881",
+      "spaceId": "20881",
+      "spaceCode": "5C881",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 462,
+        "y": 257.38
+      }
+    },
+    {
+      "spaceName": "882",
+      "spaceId": "20882",
+      "spaceCode": "5C882",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 480,
+        "y": 257.38
+      }
+    },
+    {
+      "spaceName": "883",
+      "spaceId": "20883",
+      "spaceCode": "5C883",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 498,
+        "y": 257.38
+      }
+    },
+    {
+      "spaceName": "884",
+      "spaceId": "20884",
+      "spaceCode": "5C884",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 282,
+        "y": 274.13
+      }
+    },
+    {
+      "spaceName": "885",
+      "spaceId": "20885",
+      "spaceCode": "5C885",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 300,
+        "y": 274.13
+      }
+    },
+    {
+      "spaceName": "886",
+      "spaceId": "20886",
+      "spaceCode": "5C886",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 318,
+        "y": 274.13
+      }
+    },
+    {
+      "spaceName": "887",
+      "spaceId": "20887",
+      "spaceCode": "5C887",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 336,
+        "y": 274.13
+      }
+    },
+    {
+      "spaceName": "888",
+      "spaceId": "20888",
+      "spaceCode": "5C888",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 354,
+        "y": 274.13
+      }
+    },
+    {
+      "spaceName": "889",
+      "spaceId": "20889",
+      "spaceCode": "5C889",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 372,
+        "y": 274.13
+      }
+    },
+    {
+      "spaceName": "890",
+      "spaceId": "20890",
+      "spaceCode": "5C890",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 390,
+        "y": 274.13
+      }
+    },
+    {
+      "spaceName": "891",
+      "spaceId": "20891",
+      "spaceCode": "5C891",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 408,
+        "y": 274.13
+      }
+    },
+    {
+      "spaceName": "892",
+      "spaceId": "20892",
+      "spaceCode": "5C892",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 426,
+        "y": 274.13
+      }
+    },
+    {
+      "spaceName": "893",
+      "spaceId": "20893",
+      "spaceCode": "5C893",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 444,
+        "y": 274.13
+      }
+    },
+    {
+      "spaceName": "894",
+      "spaceId": "20894",
+      "spaceCode": "5C894",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 462,
+        "y": 274.13
+      }
+    },
+    {
+      "spaceName": "895",
+      "spaceId": "20895",
+      "spaceCode": "5C895",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 480,
+        "y": 274.13
+      }
+    },
+    {
+      "spaceName": "896",
+      "spaceId": "20896",
+      "spaceCode": "5C896",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 498,
+        "y": 274.13
+      }
+    },
+    {
+      "spaceName": "897",
+      "spaceId": "20897",
+      "spaceCode": "5C897",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 282,
+        "y": 290.88
+      }
+    },
+    {
+      "spaceName": "898",
+      "spaceId": "20898",
+      "spaceCode": "5C898",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 300,
+        "y": 290.88
+      }
+    },
+    {
+      "spaceName": "899",
+      "spaceId": "20899",
+      "spaceCode": "5C899",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 318,
+        "y": 290.88
+      }
+    },
+    {
+      "spaceName": "900",
+      "spaceId": "20900",
+      "spaceCode": "5C900",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 336,
+        "y": 290.88
+      }
+    },
+    {
+      "spaceName": "901",
+      "spaceId": "20901",
+      "spaceCode": "5C901",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 354,
+        "y": 290.88
+      }
+    },
+    {
+      "spaceName": "902",
+      "spaceId": "20902",
+      "spaceCode": "5C902",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 372,
+        "y": 290.88
+      }
+    },
+    {
+      "spaceName": "903",
+      "spaceId": "20903",
+      "spaceCode": "5C903",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 390,
+        "y": 290.88
+      }
+    },
+    {
+      "spaceName": "904",
+      "spaceId": "20904",
+      "spaceCode": "5C904",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 408,
+        "y": 290.88
+      }
+    },
+    {
+      "spaceName": "905",
+      "spaceId": "20905",
+      "spaceCode": "5C905",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 426,
+        "y": 290.88
+      }
+    },
+    {
+      "spaceName": "906",
+      "spaceId": "20906",
+      "spaceCode": "5C906",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 444,
+        "y": 290.88
+      }
+    },
+    {
+      "spaceName": "907",
+      "spaceId": "20907",
+      "spaceCode": "5C907",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 462,
+        "y": 290.88
+      }
+    },
+    {
+      "spaceName": "908",
+      "spaceId": "20908",
+      "spaceCode": "5C908",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 480,
+        "y": 290.88
+      }
+    },
+    {
+      "spaceName": "909",
+      "spaceId": "20909",
+      "spaceCode": "5C909",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 498,
+        "y": 290.88
+      }
+    },
+    {
+      "spaceName": "910",
+      "spaceId": "20910",
+      "spaceCode": "5C910",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 282,
+        "y": 307.63
+      }
+    },
+    {
+      "spaceName": "911",
+      "spaceId": "20911",
+      "spaceCode": "5C911",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 300,
+        "y": 307.63
+      }
+    },
+    {
+      "spaceName": "912",
+      "spaceId": "20912",
+      "spaceCode": "5C912",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 318,
+        "y": 307.63
+      }
+    },
+    {
+      "spaceName": "913",
+      "spaceId": "20913",
+      "spaceCode": "5C913",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 336,
+        "y": 307.63
+      }
+    },
+    {
+      "spaceName": "914",
+      "spaceId": "20914",
+      "spaceCode": "5C914",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 354,
+        "y": 307.63
+      }
+    },
+    {
+      "spaceName": "915",
+      "spaceId": "20915",
+      "spaceCode": "5C915",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 372,
+        "y": 307.63
+      }
+    },
+    {
+      "spaceName": "916",
+      "spaceId": "20916",
+      "spaceCode": "5C916",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 390,
+        "y": 307.63
+      }
+    },
+    {
+      "spaceName": "917",
+      "spaceId": "20917",
+      "spaceCode": "5C917",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 408,
+        "y": 307.63
+      }
+    },
+    {
+      "spaceName": "918",
+      "spaceId": "20918",
+      "spaceCode": "5C918",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 426,
+        "y": 307.63
+      }
+    },
+    {
+      "spaceName": "919",
+      "spaceId": "20919",
+      "spaceCode": "5C919",
+      "mapName": "LabSeat demo 5F",
+      "position": {
+        "x": 444,
+        "y": 307.63
+      }
+    }
+  ]
+}

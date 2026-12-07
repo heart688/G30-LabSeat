@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+demo_out/
+*.mp4
+*.avi
+*.zip
+.pytest_cache/
+# ABODA clips / frames have no licence: never commit them
+data/aboda/

@@ -1,0 +1,15 @@
+.DS_Store
+.env*
+*.sqlite*
+*.db*
+*.log
+*.zip
+*.pt
+node_modules/
+dist/
+coverage/
+lab-seat-api/data/
+__pycache__/
+.pytest_cache/
+.venv/
+runs/

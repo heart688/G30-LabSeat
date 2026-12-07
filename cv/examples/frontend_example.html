@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>LabSeat CV API demo</title>
+<body style="font-family:sans-serif;max-width:720px;margin:2em auto">
+<h3>LabSeat CV API example</h3>
+<p>API base: <input id="base" value="http://127.0.0.1:8000" size="30">
+<input type="file" id="file" accept="image/*"> <button id="go">Update seats</button></p>
+<pre id="out">choose an image…</pre>
+<script>
+const out = document.getElementById("out");
+document.getElementById("go").onclick = async () => {
+  const f = document.getElementById("file").files[0];
+  if (!f) return;
+  const base = document.getElementById("base").value;
+  const fd = new FormData();
+  fd.append("file", f);
+  const t = Date.now() / 1000;               // frame time in seconds (any increasing clock)
+  const res = await fetch(`${base}/seats/update?t=${t}`, { method: "POST", body: fd });
+  const data = await res.json();
+  out.textContent = data.seats.map(s => `${s.seat_id}: ${s.state}`).join("\n") +
+                    "\n\n" + JSON.stringify(data, null, 2);
+};
+</script>
+</body></html>

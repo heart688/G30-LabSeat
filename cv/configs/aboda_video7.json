@@ -1,0 +1,23 @@
+{
+ "camera_id": "aboda-video7",
+ "profile": "demo",
+ "normalized": false,
+ "note": "ABODA video7 (720x480). Coordinates only, no video. seat = person zone (person-box centre inside it), desk = item zone. purple bag left on the back-left desk. Demo clock: hogging after 15 s.",
+ "seats": [
+  {
+   "id": "Seat A",
+   "seat": [
+    90,
+    0,
+    290,
+    190
+   ],
+   "desk": [
+    10,
+    75,
+    195,
+    215
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+name: labseat
+
+services:
+  api:
+    build: ./lab-seat-api
+    ports:
+      - "${LABSEAT_API_PORT:-8787}:8787"
+    volumes:
+      - labseat-data:/data
+    environment:
+      PORT: "8787"
+      LABSEAT_DATA_DIR: /data
+      LABSEAT_SENSOR_KEY: "${LABSEAT_SENSOR_KEY:-}"
+      LABSEAT_REVIEW_KEY: "${LABSEAT_REVIEW_KEY:-}"
+      LABSEAT_SENSOR_BINDINGS: "${LABSEAT_SENSOR_BINDINGS:-}"
+      LABSEAT_DEMO_ENABLED: "${LABSEAT_DEMO_ENABLED:-0}"
+      LABSEAT_REPLAY_ENABLED: "${LABSEAT_REPLAY_ENABLED:-0}"
+    restart: unless-stopped
+
+  web:
+    build: ./lab-seat-web
+    ports:
+      - "${LABSEAT_WEB_PORT:-80}:80"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  labseat-data:

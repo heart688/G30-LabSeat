@@ -1,0 +1,12 @@
+{
+  "camera_id": "lab-cam-1",
+  "profile": "demo",
+  "normalized": false,
+  "config": {
+    "person_min_conf": 0.30
+  },
+  "seats": [
+    { "id": "A1", "seat": [100, 100, 300, 420], "desk": [300, 280, 560, 420] },
+    { "id": "A2", "seat": [640, 100, 840, 420], "desk": [840, 280, 1100, 420] }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "description": "Synthetic detection boxes for a single course-demo seat. No campus footage or model outputs.",
+  "display_seat": "4F K zone, seat 1",
+  "source_id": "cv-replay-course-demo",
+  "image_size": [640, 480],
+  "seat": { "id": "seat-422", "code": "4K001", "floor": "4F", "area": "K", "chair_box": [90, 100, 255, 395], "desk_box": [255, 225, 500, 390] },
+  "duration_s": 957,
+  "report_offsets_s": [949],
+  "observations": [
+    { "at_s": 0, "person": true,  "belongings": true },
+    { "at_s": 5, "person": false, "belongings": true },
+    { "at_s": 29, "person": true, "belongings": true },
+    { "at_s": 36, "quality": "unknown" },
+    { "at_s": 42, "person": true, "belongings": true },
+    { "at_s": 46, "person": false, "belongings": true },
+    { "at_s": 951, "person": false, "belongings": false }
+  ]
+}

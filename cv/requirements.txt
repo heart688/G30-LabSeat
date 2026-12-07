@@ -1,0 +1,12 @@
+# Core (detection + occupancy engine + Python API)
+ultralytics>=8.3.0        # tested with 8.4.229
+torch>=2.2                # CPU is fine; see README for a CUDA build
+torchvision>=0.17
+opencv-python-headless>=4.8
+numpy>=1.24
+pyyaml>=6.0
+pillow>=10.0
+# HTTP service (optional)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9

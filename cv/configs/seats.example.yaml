@@ -1,0 +1,14 @@
+# Coordinates are pixels of the frame you send (set normalized: true to use 0..1 fractions).
+camera_id: lab-cam-1
+profile: demo          # demo = 15 s until SEAT_HOGGING; production = 15 min
+normalized: false
+config:                # optional overrides, every key is a StateConfig field
+  person_min_conf: 0.30
+  # hog_after_s: 600
+seats:
+  - id: A1
+    seat: [100, 100, 300, 420]   # person zone: a person's box CENTRE inside it = seated
+    desk: [300, 280, 560, 420]   # item zone: belongings put down here
+  - id: A2
+    seat: [640, 100, 840, 420]
+    desk: [840, 280, 1100, 420]
