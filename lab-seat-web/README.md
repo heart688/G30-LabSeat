@@ -29,13 +29,18 @@ VITE_LABSEAT_SITE_NAME_ZH=我的学习空间
 VITE_LABSEAT_SITE_NAME_EN=My Study Space
 VITE_LABSEAT_PHOTO_URL=/local-media/venue.webp
 VITE_LABSEAT_PHOTO_CREDIT=场地方提供 / Venue photo
-VITE_LABSEAT_GUIDE_4F_URL=/local-media/floor4.webp
-VITE_LABSEAT_GUIDE_5F_URL=/local-media/floor5.webp
+VITE_LABSEAT_GUIDE_4F_ZH_URL=/local-media/floor4-zh.webp
+VITE_LABSEAT_GUIDE_4F_EN_URL=/local-media/floor4-en.webp
+VITE_LABSEAT_GUIDE_5F_SHARED_URL=/local-media/floor5-symbols.webp
 ```
 
-For Docker, pass the same options through `build.args` on the `web` service and serve the files at the configured URLs, for example via an approved web host or a read-only mount at `/usr/share/nginx/html/local-media`. The guide images are shown when the API is using a custom layout. Empty or unavailable images leave the original artwork and coordinate map available. Vite build variables are public application configuration.
+Both floors accept `ZH_URL`, `EN_URL`, and `SHARED_URL` with the `VITE_LABSEAT_GUIDE_4F_` or `VITE_LABSEAT_GUIDE_5F_` prefix. Use `SHARED_URL` for guide artwork suitable for both languages, such as a diagram with only symbols. The existing `VITE_LABSEAT_GUIDE_4F_URL` and `VITE_LABSEAT_GUIDE_5F_URL` serve as Chinese URLs when `ZH_URL` is unset. To keep an existing language-neutral guide visible in both languages, move its URL to `SHARED_URL`.
 
-Docker 可在 `web` 服务的 `build.args` 传入相同配置，素材可由获准的网站提供，或只读挂载到 `/usr/share/nginx/html/local-media`。API 使用自定义布局时显示设施导览；未配置或加载失败时，原创插画与座位坐标图仍可用。Vite 构建变量会写入公开的前端资源。
+两层都支持 `ZH_URL`、`EN_URL` 和 `SHARED_URL`，前缀分别为 `VITE_LABSEAT_GUIDE_4F_` 和 `VITE_LABSEAT_GUIDE_5F_`。`SHARED_URL` 用于两种语言均适用的导览，例如仅用图标的示意图。未设 `ZH_URL` 时，原有 `VITE_LABSEAT_GUIDE_4F_URL` 和 `VITE_LABSEAT_GUIDE_5F_URL` 继续用作中文版。已有的通用图可将地址移至 `SHARED_URL`，供两种语言使用。
+
+Guide images are shown for custom layouts. The app tries the image for the current language, then the shared image if configured. The seat map from the configured coordinates stays available throughout. For Docker, set the options in `build.args` on the `web` service and serve the files at the configured URLs, such as via an approved host or a read-only mount at `/usr/share/nginx/html/local-media`. Vite build variables are public application configuration.
+
+自定义布局优先加载当前语言的导览图，其次加载已配置的通用图。根据实际配置坐标绘制的座位图始终可用。Docker 可通过 `web` 服务的 `build.args` 传入配置，素材可由获准的网站提供，或只读挂载到 `/usr/share/nginx/html/local-media`。Vite 构建变量会写入公开的前端资源。
 
 ## Public assets / 公开素材
 

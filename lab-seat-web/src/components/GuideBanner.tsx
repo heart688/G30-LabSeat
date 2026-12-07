@@ -6,7 +6,7 @@ import {
   type FacilityFilter, type GuideBand,
 } from '../data/floorGuide'
 import { siteMedia } from '../data/site'
-import { useLanguage } from '../i18n'
+import { useLanguage, type Language } from '../i18n'
 import type { FloorId, Seat } from '../types'
 import './floorMap.css'
 
@@ -283,12 +283,11 @@ function ConfiguredGuide({ floor, seats, selectedSeat, onAreaChange }: {
   selectedSeat?: Seat
   onAreaChange?: (area: string) => void
 }) {
-  const { t } = useLanguage()
-  const [mediaFailed, setMediaFailed] = useState(false)
+  const { language, t } = useLanguage()
   const [zoomed, setZoomed] = useState(false)
   const frame = floorMapFrame(floor, 'ALL', seats)
   const areas = [...new Set(seats.map((seat) => seat.area))].sort()
-  const image = siteMedia.guide[floor]
+  const guide = siteMedia.guide[floor]
 
   return (
     <div className="floor-facilities floor-facilities--configured">
@@ -324,13 +323,43 @@ function ConfiguredGuide({ floor, seats, selectedSeat, onAreaChange }: {
           {areas.map((area) => <button key={area} type="button" onClick={() => onAreaChange(area)}>{t(`${area} 区`, `Zone ${area}`)}</button>)}
         </div>
       )}
-      {image && !mediaFailed && (
-        <figure className="floor-facilities__figure floor-facilities__configured-media">
-          <img src={image} alt={t(`${floor} 场地导览`, `Venue guide for ${floor}`)} onError={() => setMediaFailed(true)} />
+      {(guide.zh || guide.en || guide.shared) && (
+        <ConfiguredGuideMedia key={language} floor={floor} language={language} />
+      )}
+    </div>
+  )
+}
+
+function ConfiguredGuideMedia({ floor, language }: { floor: FloorId; language: Language }) {
+  const { t } = useLanguage()
+  const guide = siteMedia.guide[floor]
+  const images = [...new Set([guide[language], guide.shared].filter(Boolean))]
+  const [attempt, setAttempt] = useState(0)
+  const [loaded, setLoaded] = useState(false)
+  const image = images[attempt]
+  const status = attempt > 0
+    ? t('设施导览图片加载失败。', 'The facility guide image could not be loaded.')
+    : t('暂无中文版设施导览。', 'An English facility guide is unavailable.')
+
+  return (
+    <>
+      {image && (
+        <figure className="floor-facilities__figure floor-facilities__configured-media" hidden={!loaded}>
+          <img
+            key={image}
+            src={image}
+            alt={t(`${floor} 设施导览图`, `Facility guide for ${floor}`)}
+            onLoad={() => setLoaded(true)}
+            onError={() => {
+              setLoaded(false)
+              setAttempt(attempt + 1)
+            }}
+          />
           <figcaption>{t('场地方提供的设施导览', 'Facility guide supplied by the venue')}</figcaption>
         </figure>
       )}
-    </div>
+      <p className="floor-facilities__configured-empty" role="status" hidden={Boolean(image)}>{!image && status}</p>
+    </>
   )
 }
 
