@@ -147,7 +147,7 @@ export function LabPage() {
         <div className="home-hero-photo"><CampusPhoto /></div>
         <div className="home-hero-copy">
           <p className="home-hero-location"><MapPin size={16} aria-hidden="true" /> {customLayout ? t(siteName.zh, siteName.en) : t('开源演示 · 合成座位', 'Open-source demo · Synthetic seats')}</p>
-          <h1 id="home-title">{t('找个座位，', 'A place')}<br />{t('安心自习', 'to focus')}</h1>
+          <h1 id="home-title">{t('找个座位，', 'A place')}<br /><span>{t('安心自习', 'to focus')}</span></h1>
           <p className="home-hero-description">{t('查看四、五层布局，按时段预约自习座位。', 'Explore floors 4 and 5 and book a study seat.')}</p>
           <a className="home-hero-link" href="#floor-guide">
             {t('查看楼层与设施', 'Explore floors and facilities')} <ArrowDown size={15} aria-hidden="true" />
